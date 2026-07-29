@@ -1,0 +1,8 @@
+Flask
+Flask-SQLAlchemy
+Flask-Login
+Werkzeug
+Flask-SocketIO
+gunicorn
+gevent
+gevent-websocket
